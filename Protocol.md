@@ -2,9 +2,9 @@ The protocol is based on a simple **UDP** Request -> Reply system. The car is co
 
 ## Datagram description : 
 ```
-+--------+-------------+
++--------+-----//------+
 | OPCode |    Data     |
-+--------+-------------+
++--------+-----//------+
   1 Byte    X Byte(s)
 ```
 ## Message description

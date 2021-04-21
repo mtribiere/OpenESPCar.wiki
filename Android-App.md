@@ -1,0 +1,1 @@
+The Android app is a direct implementation of the protocol to demonstrate it's usability.

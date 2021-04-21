@@ -1,0 +1,1 @@
+The protocol is based on simple **UDP** Request -> Reply system.

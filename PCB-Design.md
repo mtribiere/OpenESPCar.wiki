@@ -1,2 +1,3 @@
 The PCB is still in WIP.
-![](/img/PCB_Progress.png?raw=true "Picture")
+
+![](https://github.com/mtribiere/OpenESPCar/blob/main/img/PCB_Progress.png "Picture")

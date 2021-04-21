@@ -1,0 +1,1 @@
+The firmware is written is pure C with the FreeRTOS official SDK only.
